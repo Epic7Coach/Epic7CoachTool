@@ -15,4 +15,8 @@
 1. 위 다운로드 링크에서 `Epic7CoachTool.exe`를 받아 실행하세요.
 2. 장비를 스캔할 때 스캔 도우미가 관리자 권한을 요청할 수 있습니다.
 
-도감과 티어표를 보려면 인터넷 연결과 Microsoft Edge WebView2 런타임이 필요합니다.
+도감과 티어표를 보려면 인터넷 연결이 필요합니다.
+
+## 문제 해결
+
+앱에서 도감이나 티어표가 열리지 않으면 [WebView2 런타임](https://developer.microsoft.com/ko-kr/microsoft-edge/webview2/)이 설치되어 있는지 확인해 주세요.
