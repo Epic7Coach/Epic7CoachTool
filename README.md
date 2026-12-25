@@ -20,3 +20,29 @@
 ## 문제 해결
 
 앱에서 도감이나 티어표가 열리지 않으면 [WebView2 런타임](https://developer.microsoft.com/ko-kr/microsoft-edge/webview2/)이 설치되어 있는지 확인해 주세요.
+
+
+---
+
+# Epic7Coach Tool
+
+[Download Epic7CoachTool.exe for Windows](https://github.com/Epic7Coach/Epic7CoachTool/releases/latest/download/Epic7CoachTool.exe) · [All Releases](https://github.com/Epic7Coach/Epic7CoachTool/releases) · [Epic7Coach Website](https://epic7coach.com/)
+
+Epic7Coach Tool is a Windows application that helps you manage your Epic Seven gear and explore hero information.
+
+## Key Features
+
+- **Gear Scanner** — Scan your gear inventory and import the results into the Epic7Coach Training Lab. No Epic7Coach login is required to scan your gear.
+- **Hero Library & Artifact Library** — Browse detailed information about heroes and artifacts.
+- **Tier List** — View the Epic Seven tier list directly within the app.
+
+## Getting Started
+
+1. Download `Epic7CoachTool.exe` using the link above and run the application.
+2. The scanner helper may request administrator privileges when scanning your gear.
+
+An internet connection is required to access the Hero Library, Artifact Library, and Tier List.
+
+## Troubleshooting
+
+If the libraries or tier list fail to load within the app, please make sure that the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) is installed.
